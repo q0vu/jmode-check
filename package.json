@@ -1,0 +1,19 @@
+{
+  "name": "jmode-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Strict JSON checker for model and webhook JSONL payloads.",
+  "author": "q0vu",
+  "license": "MIT",
+  "bin": {
+    "jmode": "./src/jmode.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/jmode.ts && node --experimental-strip-types --check src/jsoncheck.ts && node --experimental-strip-types --check src/webhook.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
